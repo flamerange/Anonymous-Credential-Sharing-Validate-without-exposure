@@ -1,0 +1,15 @@
+[package]
+name = "AnonymousCredentialSharing–Validatewithoutexposure"
+version = "1.0.0"
+authors = []
+
+[addresses]
+MyModule="f23659b21b27094f2dd3785c6bb319dc98df0b702266f0a001f38a3f89d035a1"
+[dev-addresses]
+
+[dependencies.AptosFramework]
+git = "https://github.com/aptos-labs/aptos-framework.git"
+rev = "mainnet"
+subdir = "aptos-framework"
+
+[dev-dependencies]
